@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-portrait",
+      "description": "Dramatic black and white close-up portrait",
+      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=1920&h=1080&auto=format&fit=crop",
+      "imageHint": "dramatic portrait"
+    },
+    {
+      "id": "narrative-1",
+      "description": "Confident expression portrait",
+      "imageUrl": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?q=80&w=800&h=1200&auto=format&fit=crop",
+      "imageHint": "confident woman"
+    },
+    {
+      "id": "narrative-2",
+      "description": "Artistic expression portrait",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=800&h=1200&auto=format&fit=crop",
+      "imageHint": "artistic portrait"
+    },
+    {
+      "id": "narrative-3",
+      "description": "Presence and poise portrait",
+      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&h=1200&auto=format&fit=crop",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "layered-1",
+      "description": "Floating portrait 1",
+      "imageUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=600&h=800&auto=format&fit=crop",
+      "imageHint": "fashion model"
+    },
+    {
+      "id": "layered-2",
+      "description": "Floating portrait 2",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=600&h=800&auto=format&fit=crop",
+      "imageHint": "man headshot"
+    },
+    {
+      "id": "layered-3",
+      "description": "Floating portrait 3",
+      "imageUrl": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=600&h=800&auto=format&fit=crop",
+      "imageHint": "urban style"
+    }
+  ]
 }
