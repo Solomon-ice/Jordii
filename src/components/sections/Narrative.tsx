@@ -1,13 +1,13 @@
 "use client"
-
+ 
 import React, { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 const steps = [
-  { id: 'step-1', title: 'Confidence', desc: 'The subtle power of a steady gaze.', imageId: 'narrative-1' },
-  { id: 'step-2', title: 'Expression', desc: 'Capturing the raw honesty of the moment.', imageId: 'narrative-2' },
-  { id: 'step-3', title: 'Presence', desc: 'Being entirely here, within the frame.', imageId: 'narrative-3' },
+  { id: 'step-1', title: 'The Beauty of Jodii', desc: 'There is a quiet elegance in the way Jodii moves through the world. Not loud, not forced-just natural confidence, warmth,and a presence that leaves an impression long after the moment passes.', imageId: 'narrative-1' },
+  { id: 'step-2', title: 'More Than a Moment', desc: 'Some people are simply unforgettable. Not because they try to be, but because their spirit speaks before their words ever do.', imageId: 'narrative-2' },
+  { id: 'step-3', title: 'Every Story has a Muse', desc: 'Behine every beautiful story is someone who inspires it. Jodii is not just the subject of these moments - she is the reason they exist.', imageId: 'narrative-3' },
 ];
 
 export function Narrative() {
@@ -36,15 +36,15 @@ export function Narrative() {
   return (
     <section id="narrative" className="relative bg-[#0A0A0A]" ref={containerRef}>
       <div className="flex flex-col md:flex-row min-h-screen">
-        {/* Sticky Visuals */}
-        <div className="md:w-1/2 md:h-screen md:sticky md:top-0 overflow-hidden bg-black flex items-center justify-center p-8 md:p-16">
-          <div className="relative w-full h-full max-w-md aspect-[3/4] overflow-hidden group">
+       
+        <div className="md:w-1/2 md:h-screen md:sticky md:top-0 overflow-hidden bg-black flex items-center justify-center p-8 md:p-16 rounded-3xl">
+          <div className="relative w-full h-full max-w-md aspect-[3/4] overflow-hidden group rounded-3xl">
             {steps.map((step, idx) => {
               const img = PlaceHolderImages.find(p => p.id === step.imageId);
               return (
                 <div 
                   key={step.id}
-                  className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${activeStep === idx ? 'opacity-100 scale-100' : 'opacity-0 scale-110'}`}
+                  className={`absolute rounded-3xl inset-0 transition-opacity duration-1000 ease-in-out ${activeStep === idx ? 'opacity-100 scale-100' : 'opacity-0 scale-110 '}`}
                 >
                   {img && (
                     <Image 

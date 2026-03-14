@@ -34,7 +34,7 @@ export function Layered3D() {
           <p className="text-xs uppercase tracking-[0.5em] text-white/40">Layers of Presence</p>
         </div>
 
-        {/* Floating Images */}
+        
         <div className="absolute inset-0 pointer-events-none">
           {images.map((img, i) => (
             <div 

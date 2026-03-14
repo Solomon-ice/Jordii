@@ -3,9 +3,9 @@ import { Menu } from 'lucide-react';
 
 export function Navbar() {
   return (
-    <nav className="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-8 py-8 md:px-16">
-      <div className="text-white font-headline text-xl tracking-widest uppercase cursor-pointer hover:opacity-70 transition-opacity">
-        Narrative Lens
+    <nav className="fixed top-6 left-1/2 gap-4 -translate-x-1/2  rounded-3xl bg-black/50 backdrop-blur-md z-50 flex items-center justify-between px-8 py-6 md:px-19 border border-white/20">
+      <div className="item-center text-bold flex items-center text-white font-headline text-xl tracking-widest uppercase cursor-pointer hover:opacity-70 transition-opacity">
+      ItzKarJodii
       </div>
       <div className="hidden md:flex items-center gap-12 text-xs uppercase tracking-[0.2em] font-medium text-white/60">
         <a href="#hero" className="hover:text-white transition-colors">Vision</a>
