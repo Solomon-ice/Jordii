@@ -1,5 +1,5 @@
 import React from 'react';
-import { Instagram, Twitter, Mail, ArrowUpRight } from 'lucide-react';
+import { Instagram,  ArrowUpRight } from 'lucide-react';
 import { IoLogoTiktok } from "react-icons/io5";
 
 export function Contact() {
